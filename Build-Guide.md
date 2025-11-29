@@ -47,7 +47,10 @@ Clip the pins a bit for MCU clearance after soldering
 
 ![7-Place-Reset](https://github.com/user-attachments/assets/53d5968e-70c8-4e17-912e-2325eca9e213)
 
-Now it's time for the reset switch. Place the component on the top side of the PCB and flip to solder in place, using the same "one pin then check alignment" trick stated in previous steps.![[7-1-Clip-Reset-Legs.jpg]]
+Now it's time for the reset switch. Place the component on the top side of the PCB and flip to solder in place, using the same "one pin then check alignment" trick stated in previous steps.!
+
+![7-1-Clip-Reset-Legs](https://github.com/user-attachments/assets/d7f898c3-bf8f-4184-88bf-b28a33b9757d)
+
 Carefully clip the pins for the reset switch much in the same way you did with the power switch pins.
 
 ### MCU
