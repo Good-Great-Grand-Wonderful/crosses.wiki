@@ -1,3 +1,3 @@
 Welcome to the crosses wiki!
 
-[Soldering Guide](url)
+[Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/Build-Guide-%E2%80%90-Soldering)
