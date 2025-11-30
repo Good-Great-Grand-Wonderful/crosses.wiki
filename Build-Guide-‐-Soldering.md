@@ -41,7 +41,7 @@ Flip the board and solder the connector. Tack one pin first, check alignment, th
 
 ![5-Place-Switch](https://github.com/user-attachments/assets/b8067961-4a7b-466e-850b-f7f7af2e1716)
 
-Flip the board back over and place the power switch. Note that the silkscreen outline wraps around the component to indicate correct positioning.
+Flip the board back over and place the power switch. Position the component to match the silk-screening on the board.
 
 ![6-Solder-Switch](https://github.com/user-attachments/assets/7bb3d512-d840-46ea-a887-5295405352e7)
 
