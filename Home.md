@@ -40,7 +40,7 @@ The pre-built firmware files are already ZMK Studio compatible.
 
 For deeper customization (combos, macros, behaviors, etc.), you can build your own firmware using GitHub.
 
-### Base Templates
+#### Base Templates
 
 |Model | Template |
 |---|---|
