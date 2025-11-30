@@ -40,6 +40,15 @@ The pre-built firmware files are already ZMK Studio compatible.
 
 For deeper customization (combos, macros, behaviors, etc.), you can build your own firmware using GitHub.
 
+### Base Templates
+
+|Model | Template |
+|---|---|
+| 36 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-36-zmk-template)|
+| 42 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-42-zmk-template)|
+| 54 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-54-zmk-template)|
+
+
 1. Click "Use this template" on the firmware repository to create your own copy.
 2. Edit the `crosses.keymap` file in the `config` folder. See the [ZMK keymap documentation](https://zmk.dev/docs/features/keymaps) for syntax help, or use the [visual keymap editor](https://github.com/nickcoutsos/keymap-editor) for a more intuitive experience.
 3. Commit and push your changes—GitHub Actions will automatically build new firmware.
