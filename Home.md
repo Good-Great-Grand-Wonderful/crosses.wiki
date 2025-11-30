@@ -45,8 +45,8 @@ For deeper customization (combos, macros, behaviors, etc.), you can build your o
 |Model | Template |
 |---|---|
 | 36 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-36-zmk-template)|
-| 42 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-42-zmk-template)|
-| 54 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-54-zmk-template)|
+| 42 Key | [crosses-42-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-42-zmk-template)|
+| 54 Key | [crosses-54-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-54-zmk-template)|
 
 
 1. Click "Use this template" on the firmware repository to create your own copy.
