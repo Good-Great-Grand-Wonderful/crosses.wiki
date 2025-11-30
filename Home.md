@@ -1,26 +1,47 @@
-# Welcome to the Crosses/Bridges wiki!
+# Welcome to the Crosses/Bridges Wiki
 
-## Soldering/Assembly
+This wiki covers everything you need to build and customize your Crosses/Bridges split keyboard, powered by [ZMK firmware](https://zmk.dev/).
 
-[Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/Build-Guide-%E2%80%90-Soldering)
+## Getting Started
 
-## Keymap Customization with ZMK Studio
+### 1. Build Your Keyboard
 
-ZMK Studio provides runtime update functionality to ZMK powered devices, allowing users to change their keymap layers without flashing new firmware to their keyboards.
+Follow the [Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/Build-Guide-%E2%80%90-Soldering) for assembly instructions.
 
-The firmware files provided above are compatible with ZMK Studio. You can use the firmware files to flash your Corne Wireless and then use ZMK Studio to customize your keymap.
+### 2. Flash the Firmware
 
-You can use ZMK Studio with Chrome/Edge at https://zmk.studio/. The web app does not support updating via BLE, but the native app does.
+Before customizing anything, you'll need to install the base firmware on both halves of your keyboard.
 
-To use the native app for Linux, macOS, or Windows, download the appropriate file from the [latest release](https://github.com/zmkfirmware/zmk-studio/releases).
+1. Plug the **right half** into your computer via USB.
+2. Double-tap the reset button to enter bootloader mode—a drive called `NICENANO` should appear.
+3. Drag and drop the `crosses_right-nice_nano_v2-zmk.uf2` file onto the drive (or copy it from your terminal).
+4. The drive will disappear and the keyboard half will reboot automatically.
+5. Repeat steps 1–4 for the **left half** using the corresponding `.uf2` file.
+6. Flip the power switches on (push up) on each half to enable Bluetooth.
 
-## Custom Firmware
+> **Tip:** Make sure you flash the correct `.uf2` file to each side—they are not interchangeable.
 
-After using the template in the top right corner, your firmware will now be built by GitHub Actions.
+## Customizing Your Keymap
 
-Now you can edit the crosses.keymap file to your liking. You can find this file in the config folder. For documentation on customizing your keymap, check out the [ZMK documentation](https://zmk.dev/docs/features/keymaps). Alternatively, use the [visual online keymap editor by Nick Coutsos](https://github.com/nickcoutsos/keymap-editor), which makes things really easy!
+You have two options for customizing your layout:
 
-After adjusting the keymap and saving your changes in GitHub, a new firmware file will be built. You can find the firmware files in the Actions tab. Click the latest workflow and then click the firmware artifact under the Artifacts section at the bottom. A zip file with the firmware will be downloaded.
+### Option A: ZMK Studio (Easiest)
 
-Now you can update your keyboard with the new firmware.
+ZMK Studio lets you remap keys in real-time without reflashing firmware—perfect for quick tweaks and experimentation.
 
+**How to use it:**
+
+- **Web app:** Open [zmk.studio](https://zmk.studio/) in Chrome or Edge. Connect your keyboard via USB (Bluetooth is not supported in the browser).
+- **Desktop app:** For Bluetooth support, download the native app for [Linux, macOS, or Windows](https://github.com/zmkfirmware/zmk-studio/releases).
+
+The pre-built firmware files are already ZMK Studio compatible.
+
+### Option B: Custom Firmware (Advanced)
+
+For deeper customization (combos, macros, behaviors, etc.), you can build your own firmware using GitHub.
+
+1. Click "Use this template" on the firmware repository to create your own copy.
+2. Edit the `crosses.keymap` file in the `config` folder. See the [ZMK keymap documentation](https://zmk.dev/docs/features/keymaps) for syntax help, or use the [visual keymap editor](https://github.com/nickcoutsos/keymap-editor) for a more intuitive experience.
+3. Commit and push your changes—GitHub Actions will automatically build new firmware.
+4. Go to the **Actions** tab, click the latest workflow run, and download the `firmware` artifact (a `.zip` file).
+5. Flash the new `.uf2` files to your keyboard using the steps above.
