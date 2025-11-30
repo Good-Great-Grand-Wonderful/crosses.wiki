@@ -54,3 +54,7 @@ For deeper customization (combos, macros, behaviors, etc.), you can build your o
 3. Commit and push your changes—GitHub Actions will automatically build new firmware.
 4. Go to the **Actions** tab, click the latest workflow run, and download the `firmware` artifact (a `.zip` file).
 5. Flash the new `.uf2` files to your keyboard using the steps above.
+
+## Pinout
+<img alt="CROSSES-PINOUT" src="https://github.com/user-attachments/assets/35936956-c291-44f8-9fbc-3880435a5ac8" />
+
