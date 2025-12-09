@@ -1,5 +1,3 @@
-# Build Guide : Final Assembly
-
 ## Before You Begin
 
 - Complete the [Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/Build-Guide-%E2%80%90-Soldering) for both halves before proceeding.
