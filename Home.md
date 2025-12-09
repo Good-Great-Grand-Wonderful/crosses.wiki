@@ -6,7 +6,7 @@ This wiki covers everything you need to build and customize your Crosses/Bridges
 
 ### 1. Build Your Keyboard
 
-Follow the [Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/1.-Build-Guide-:-Soldering) for assembly instructions followed by the [Assembly Guide]()
+Follow the [Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/1.-Build-Guide-:-Soldering) for assembly instructions followed by the [Assembly Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/2.-Build-Guide-:-Final-Assembly)
 
 ### 2. Flash the Firmware
 
