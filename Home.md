@@ -19,7 +19,7 @@ Before customizing anything, install the base firmware on both halves:
 
 1. Plug the **right half** into your computer via USB.
 2. Double-tap the reset button to enter bootloader mode—a drive called `NICENANO` should appear.
-3. Drag and drop `crosses_right-nice_nano_v2-zmk.uf2` onto the drive.
+3. Drag and drop `crosses<size>_right.uf2` onto the drive.
 4. The drive will disappear and the keyboard half will reboot automatically.
 5. Repeat steps 1–4 for the **left half** using the corresponding `.uf2` file.
 6. Flip both power switches on (push up) to enable Bluetooth.
