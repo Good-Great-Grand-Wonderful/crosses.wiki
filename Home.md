@@ -2,6 +2,8 @@
 
 This wiki covers everything you need to build and customize your Crosses/Bridges split keyboard, powered by [ZMK firmware](https://zmk.dev/).
 
+Need help? [Join the Discord!](https://discord.gg/uQb9UgrGbe)
+
 ---
 
 ## Getting Started
