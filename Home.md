@@ -33,7 +33,7 @@ Before customizing anything, install the base firmware on both halves:
 
 ### Option A: ZMK Studio (Easiest)
 
-ZMK Studio lets you remap keys in real-time without reflashing—perfect for quick tweaks and experimentation. The pre-built firmware is already ZMK Studio compatible.
+ZMK Studio lets you remap keys in real-time without reflashing—perfect for quick tweaks and experimentation. The [pre-built firmware](https://github.com/Good-Great-Grand-Wonderful/crosses/releases) is already ZMK Studio compatible.
 
 | Platform | How to Connect |
 | --- | --- |
