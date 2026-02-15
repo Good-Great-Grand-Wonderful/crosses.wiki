@@ -12,7 +12,7 @@ Need help? [Join the Discord!](https://discord.gg/uQb9UgrGbe)
 
 New to the build? Follow these guides in order:
 
-1. [Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/1.-Build-Guide-:-Soldering) — solder the MCU, connectors, and hotswap sockets
+1. [Soldering Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/1.-Build-Guide-%E2%80%90-Soldering) — solder the MCU, connectors, and hotswap sockets
 2. [Final Assembly Guide](https://github.com/Good-Great-Grand-Wonderful/crosses/wiki/2.-Build-Guide-:-Final-Assembly) — install heat-set inserts, route cables, and close up the case
 
 ### 2. Flash the Firmware
