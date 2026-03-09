@@ -17,25 +17,48 @@ New to the build? Follow these guides in order:
 
 ### 2. Flash the Firmware
 
-Before customizing anything, install the base firmware on both halves:
+For the default experience with ZMK Studio support, you will need to flash the firmware to both halves of the keyboard. To proceedm, you will need a:
+- USB-C cable
+- Computer
+- The `.uf2` files for your Crosses/Bridges variant
 
-1. Plug the **right half** into your computer via USB.
-2. Double-tap the reset button to enter bootloader mode—a drive called `NICENANO` should appear.
-3. Drag and drop `crosses<size>_right.uf2` onto the drive.
-4. The drive will disappear and the keyboard half will reboot automatically.
-5. Repeat steps 1–4 for the **left half** using the corresponding `.uf2` file.
-6. Flip both power switches on (push up) to enable Bluetooth.
+Find the latest release for pre-built firmware [on the releases page](https://github.com/Good-Great-Grand-Wonderful/crosses/releases).
+
+1. Plug in the right side of the keyboard into your computer via USB.
+2. Double-tap the reset button to enter bootloader mode. A storage drive named `NICENANO` should appear.
+3. Drag and drop `crosses<size>_right.uf2` onto the root of the `NICENANO` drive.
+4. Once the copying has completed, the `NICENANO`drive will disconnect. The keyboard half will reboot automatically.
+5. Repeat steps 1–4 for the left side of the keyboard. using the corresponding `.uf2` file.
+
+> [!CAUTION]
+> Flash the correct `.uf2` file to each side—they are **not** interchangeable.
+
+### 3. Connect Your Keyboard
+
+Now that your keyboard is assembled and flashed, it's time to connect it to your computer. The right side of the keyboard is the primary (listener) side and is how the left side of the keyboard communicates with your computer - a direct connection to only the left side is not supported.
+
+#### Wired Connection
+
+1. Connect the right side of the keyboard to your computer using a USB cable.
+2. Flip the power switch on the left side of the keyboard to power on the keyboard. The left side should automatically be detected by the right side.
+3. Start typing!
+
+#### Bluetooth Connection
+
+1. Flip both power switches on both sides of the keyboard to power on the keyboard. Bluetooth should automatically be enabled.
+2. On your computer, open your Bluetooth management and add a new device.
+3. Connect to the `Crosses` device that appears.
+4. Start typing!
 
 > [!TIP]
-> Flash the correct `.uf2` file to each side—they are not interchangeable.
-
+> You're able to connect to multiple Bluetooth devices. The default firmware has Bluetooth device selection in the lower layer.
 ---
 
 ## Customizing Your Keymap
 
 ### Option A: ZMK Studio (Easiest)
 
-ZMK Studio lets you remap keys in real-time without reflashing—perfect for quick tweaks and experimentation. The [pre-built firmware](https://github.com/Good-Great-Grand-Wonderful/crosses/releases) is already ZMK Studio compatible.
+ZMK Studio lets you remap keys in real-time without reflashing—perfect for quick tweaks and experimentation. The pre-built firmware is already ZMK Studio compatible.
 
 | Platform | How to Connect |
 | --- | --- |
@@ -44,15 +67,7 @@ ZMK Studio lets you remap keys in real-time without reflashing—perfect for qui
 
 ### Option B: Custom Firmware (Advanced)
 
-For deeper customization—combos, macros, behaviors, and more—build your own firmware using GitHub.
-
-#### Firmware Templates
-
-| Model | Template Repository |
-| --- | --- |
-| 36 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-36-zmk-template) |
-| 42 Key | [crosses-42-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-42-zmk-template) |
-| 54 Key | [crosses-54-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-54-zmk-template) |
+For deeper customization — combos, macros, behaviors, and more - set up your computer to use the ZMK CLI and GitHub Actions to build your own custom firmware! Follow the [ZMK User Setup Guide](https://zmk.dev/docs/user-setup) to set up your computer and use the appropriate [firmware template](#firmware-templates) for your Crosses/Bridges variant in the ZMK CLI instructions to get started.
 
 #### Build Process
 
@@ -65,6 +80,14 @@ For deeper customization—combos, macros, behaviors, and more—build your own 
 ---
 
 ## Reference
+
+### Firmware Templates
+
+| Model | Template Repository |
+| --- | --- |
+| 36 Key | [crosses-36-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-36-zmk-template) |
+| 42 Key | [crosses-42-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-42-zmk-template) |
+| 54 Key | [crosses-54-zmk-template](https://github.com/Good-Great-Grand-Wonderful/crosses-54-zmk-template) |
 
 ### Pinout Diagram
 
