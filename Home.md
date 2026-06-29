@@ -1,5 +1,8 @@
 # Welcome to the Crosses/Bridges Wiki
 
+> [!IMPORTANT]
+> Looking for V2 documentation? go here: https://github.com/Good-Great-Grand-Wonderful/crosses-v2/wiki
+
 This wiki covers everything you need to build and customize your Crosses/Bridges split keyboard, powered by [ZMK firmware](https://zmk.dev/).
 
 Need help? [Join the Discord!](https://discord.gg/uQb9UgrGbe)
